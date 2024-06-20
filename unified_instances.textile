@@ -1,4 +1,4 @@
-``[
+[
     {
         "name": "private.coffee 🇦🇹",
         "piped": "https://api.piped.private.coffee",
@@ -23,4 +23,4 @@
         "invidious": "https://invidious.privacydev.net",
         "image": "https://proxy.piped.privacydev.net"
     }
-]``
+]
