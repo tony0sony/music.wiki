@@ -9,7 +9,7 @@ PzpjzCcvOOWN7fRIGzI5su0UEbtbF1va8Vb1ylLUwLnTxIjwOP2twr7TPfoR7ZBXMUfu09H5a16bc6ox
 
 Best of Bollywood Hindi
 RDCLAK5uy_n9Fbdw7e6ap-98_A-8JYBmPv64v-Uaq1g
-K0z0hrRdcGBzuCRimbvRFrDcW0amNA15zqDxR4Tq2pzoxFNrI75Vaqc_Of3oTgaKp6h-T2JlxTZtIGs=w544-h544-s-l90-rj
+K0z0hrRdcGBzuCRimbvRFrDcW0amNA15zqDxR4Tq2pzoxFNrI75Vaqc_Of3oTgaKp6h-T2JlxTZtIGs
 
 Top 100 Music India
 PL4fGSI1pDJn40WjZ6utkIuj2rNg-7iGsq&si=m1FtdyZiL5ZlCAsu
